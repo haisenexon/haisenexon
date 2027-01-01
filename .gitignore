@@ -1,0 +1,9 @@
+# OS & Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local scratch & secrets
+.env
+.env.*
+*.local
